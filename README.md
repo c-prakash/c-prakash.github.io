@@ -24,3 +24,13 @@ Primary publication and service list: https://cprakash.com/research-and-publicat
 
 ## December 13, 2026 — publication update
 Added the December 1 original research paper, *Data as Fourth Context: Extending TOE for Organizational AI Adoption Quality – A PLS-SEM Study*, with its publisher-verified author order, issue 7(14), DOI and a research highlight drawn from the published abstract. Source: https://www.wr-publishing.org/index.php/ijarbm/article/view/1021. The archive now contains 15 entries (8 journal articles, 4 conference publications, 1 book chapter, 1 preprint and 1 dissertation). The original headshot and all other profile details remain unchanged.
+
+## V4 — feedback and usability refinements (December 13, 2026)
+- Selected review venues are visible and the full service list is behind one closed accordion, grouped by journal and conference year.
+- Engineering scope counts and a published architecture case study are shown; confidential company savings, portfolio values, incident rates, traffic and patient population metrics are deliberately excluded until the owner confirms public disclosure is permitted.
+- Each of 15 entries has its own BibTeX file in `citations/`; `publications.bib` contains the full collection. Publication resource links use the known DOI or publisher record, not invented full-text or code links. The dissertation has a related university symposium link. No paper-specific source code has been confirmed.
+- New short architecture notes are drafts based on the author's published papers and IEEE webinar. Review their first-person wording before publishing. They are commentary, not new peer-reviewed publications. GitHub projects are separately labeled historical technical contributions.
+- Latest polished headshot is embedded and included as `assets/profile.webp`. `assets/social-preview.jpg` is a 1200×630 social sharing card.
+- JSON-LD now links one Person record to all 15 scholarly entries; publication type and date are preserved. This does not guarantee search indexing, citation indexing, or knowledge-panel display.
+- The copy-email button uses Clipboard API with a local fallback; the email remains visible if copying is blocked. Empty publication search messages are created only when there are no matches.
+- Upload the entire V4 folder, including `assets/`, `citations/`, `publications.bib`, `.nojekyll`, `robots.txt`, and `sitemap.xml`. For future publications, update the article markup, its BibTeX file, the combined bibliography and the JSON-LD entry.
