@@ -21,3 +21,6 @@ Official guide: https://docs.github.com/en/pages/getting-started-with-github-pag
 
 ## Content basis
 Primary publication and service list: https://cprakash.com/research-and-publications/ (accessed December 13, 2026). Publication records are linked individually when supplied by the archive. Additional source links: official IEEE webinar, IJIKM editorial board, JCTA editorial board, conference committee pages, ORCID and ResearchGate. Career history, education, membership, Gold Editor recognition, portrait and social links are owner-provided; review and confirm before publishing. The historical writing links are from the original technical blog. No third-party endorsements, usage claims or unverified professional distinctions have been invented.
+
+## December 13, 2026 — publication update
+Added the December 1 original research paper, *Data as Fourth Context: Extending TOE for Organizational AI Adoption Quality – A PLS-SEM Study*, with its publisher-verified author order, issue 7(14), DOI and a research highlight drawn from the published abstract. Source: https://www.wr-publishing.org/index.php/ijarbm/article/view/1021. The archive now contains 15 entries (8 journal articles, 4 conference publications, 1 book chapter, 1 preprint and 1 dissertation). The original headshot and all other profile details remain unchanged.
